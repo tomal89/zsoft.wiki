@@ -1,4 +1,3 @@
-Welcome to the zsoft wiki!
 WHO WE ARE?
 “ We Build Smarter and Highly Usable Stuff! ”
 
